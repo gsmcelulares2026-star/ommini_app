@@ -1,15 +1,30 @@
 {
   "expo": {
-    "name": "ommini_app",
-    "slug": "ommini_app",
+    "name": "OmniVoice",
+    "slug": "ommini-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
+    "scheme": "omnivoice",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.omnivoice.mobile",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Permite anexar imagens e documentos quando necessario.",
+        "NSMicrophoneUsageDescription": "Permite gravar uma voz de referencia para clonagem de voz.",
+        "NSPhotoLibraryUsageDescription": "Permite selecionar arquivos de audio, imagens e documentos."
+      }
     },
     "android": {
+      "package": "com.omnivoice.mobile",
+      "permissions": [
+        "INTERNET",
+        "RECORD_AUDIO",
+        "READ_MEDIA_AUDIO",
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO"
+      ],
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -20,6 +35,11 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "7048d0de-e3de-478c-8ba2-9258dc2d39e6"
+      }
     }
   }
 }
